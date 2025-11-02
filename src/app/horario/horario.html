@@ -1,0 +1,19 @@
+<div class="horario-container">
+  <h2>Horario Semanal</h2>
+  <div class="tabla-horario">
+    <div class="encabezado">
+      <div class="celda">Hora</div>
+      <div class="celda">Lunes</div>
+      <div class="celda">Martes</div>
+      <div class="celda">Miércoles</div>
+      <div class="celda">Jueves</div>
+      <div class="celda">Viernes</div>
+      <div class="celda">Sábado</div>
+      <div class="celda">Domingo</div>
+    </div>
+    <div class="fila" *ngFor="let hora of horas">
+      <div class="celda">{{hora}}</div>
+      <div class="celda" *ngFor="let dia of dias"></div>
+    </div>
+  </div>
+</div>
