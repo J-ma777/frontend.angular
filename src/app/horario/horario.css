@@ -1,0 +1,41 @@
+.horario-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.tabla-horario {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.encabezado {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  background-color: #f5f5f5;
+  font-weight: bold;
+}
+
+.fila {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+}
+
+.celda {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+  min-height: 40px;
+}
+
+.encabezado .celda {
+  background-color: #4CAF50;
+  color: white;
+}
